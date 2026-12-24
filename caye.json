@@ -1,0 +1,227 @@
+{
+    "publisher": "Acropode",
+    "releases": [
+        {
+            "pluginId": "acropode.anime-sama-anime",
+            "name": "Anime-Sama",
+            "version": "1.2.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/anime-sama-anime/acropode.anime-sama-anime-1.2.0.zip",
+            "digest": "b93cedfbfef2f1b153b9cc1bbf21aecfea265549d475f8ece8be86476f83595a",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Anime-Sama est une plateforme française de streaming d'anime",
+            "description": "Anime-Sama est une plateforme française de streaming d'anime",
+            "languages": [
+                "fr"
+            ],
+            "tags": [
+                "anime",
+                "stream"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/anime-sama-anime/icon.png"
+        },
+        {
+            "pluginId": "acropode.french-stream",
+            "name": "French Stream",
+            "version": "1.3.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/french-stream/acropode.french-stream-1.3.0.zip",
+            "digest": "c66642c6ef8b899a3a1a4b14e5930845dce47821a2b3ce351574f77d63934d85",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "French Stream est une plateforme française de streaming pour séries et films",
+            "description": "French Stream est une plateforme française de streaming pour séries et films",
+            "languages": [
+                "fr"
+            ],
+            "tags": [
+                "movies",
+                "shows",
+                "stream"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/french-stream/icon.png"
+        },
+        {
+            "pluginId": "acropode.hentai-origines",
+            "name": "Hentai Origines (18+)",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/hentai-origines/acropode.hentai-origines-1.1.0.zip",
+            "digest": "1d91d116b01920f4ca2b95deee7f181e3c82f08e1a5a8139e9cea2137a2526cb",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Hentai Origines est une plateforme française de scantrad pour adultes",
+            "description": "Hentai Origines est une plateforme française de scantrad pour adultes",
+            "languages": [
+                "fr"
+            ],
+            "tags": [
+                "manga",
+                "reader",
+                "adult"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/hentai-origines/icon.png"
+        },
+        {
+            "pluginId": "acropode.mangalib",
+            "name": "MangaLib",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/mangalib/acropode.mangalib-1.1.0.zip",
+            "digest": "8d59592e334f02010fd5585616e0ee0e18479129eb0b05bd7aa84284c4f47e2d",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "MangaLib — это русскоязычная платформа сканлейта",
+            "description": "MangaLib — это русскоязычная платформа сканлейта",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/mangalib/icon.png"
+        },
+        {
+            "pluginId": "acropode.mangas-kai",
+            "name": "Mangas Kaï",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/mangas-kai/acropode.mangas-kai-1.1.0.zip",
+            "digest": "cd3c885793ab770f653297268477d2b44c94ced7306c1e1f2f01f8eadc7f3ff5",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Mangas Kaï est une plateforme française de scantrad",
+            "description": "Mangas Kaï est une plateforme française de scantrad",
+            "languages": [
+                "fr"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/mangas-kai/icon.png"
+        },
+        {
+            "pluginId": "acropode.mangataro",
+            "name": "MangaTaro",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/mangataro/acropode.mangataro-1.1.0.zip",
+            "digest": "8206e76288662c092357871778ed02ef3dd27986e57e0154e6db6ab3c10f37e3",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "MangaTaro is an English scanlation platform",
+            "description": "MangaTaro is an English scanlation platform",
+            "languages": [
+                "en"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/mangataro/icon.png"
+        },
+        {
+            "pluginId": "acropode.nihonkuni",
+            "name": "NihonKuni",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/nihonkuni/acropode.nihonkuni-1.1.0.zip",
+            "digest": "bfe8f6644b209297d1546cbd2db0ac9ecac24097d89596dd87e83357cf09a665",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "NihonKuniは未加工の生スキャン（raw）を提供するプラットフォームです。",
+            "description": "NihonKuniは未加工の生スキャン（raw）を提供するプラットフォームです。",
+            "languages": [
+                "ja"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/nihonkuni/icon.png"
+        },
+        {
+            "pluginId": "acropode.slashlib",
+            "name": "SlashLib",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/slashlib/acropode.slashlib-1.1.0.zip",
+            "digest": "b17f6f7479f7b07b2601e91fda0e0d91a833702d8d58df231b5e8e7774287520",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "SlashLib — это русскоязычная платформа сканлейта",
+            "description": "SlashLib — это русскоязычная платформа сканлейта",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/slashlib/icon.png"
+        },
+        {
+            "pluginId": "acropode.westmanga",
+            "name": "WestManga",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/westmanga/acropode.westmanga-1.1.0.zip",
+            "digest": "c36b58ff7b2043baadb9cd4faa85f5a2cae4056feb263b0b526b2544cd2a37f8",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "WestManga adalah situs komik terjemahan bahasa Indonesia",
+            "description": "WestManga adalah situs komik terjemahan bahasa Indonesia",
+            "languages": [
+                "id"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/westmanga/icon.png"
+        },
+        {
+            "pluginId": "acropode.zazaza",
+            "name": "ZazaZa",
+            "version": "1.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/zazaza/acropode.zazaza-1.1.0.zip",
+            "digest": "8744bd228bbee66586d2b17ca9b873c3581b59329ddddef9de0bdbfcbc9a6878",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "ZazaZa — это русскоязычная платформа сканлейта",
+            "description": "ZazaZa — это русскоязычная платформа сканлейта",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/zazaza/icon.png"
+        }
+    ]
+}
