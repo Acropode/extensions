@@ -4,9 +4,9 @@
         {
             "pluginId": "acropode.anime-sama-anime",
             "name": "Anime-Sama",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/anime-sama-anime/acropode.anime-sama-anime-2.1.0.zip",
-            "digest": "13a5c6522f82d1801b1587dc305671d1293a4e3a912a653a591e6e5518eaac68",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/anime-sama-anime/acropode.anime-sama-anime-2.1.1.zip",
+            "digest": "18ad9431285c7b7aa9de3d8c2ae2d58013f6d872d98205ca103377afd37f295a",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "Anime-Sama est une plateforme française de streaming d'anime",
@@ -24,11 +24,33 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/anime-sama-anime/icon.png"
         },
         {
+            "pluginId": "acropode.animegg",
+            "name": "Animegg",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/animegg/acropode.animegg-2.1.0.zip",
+            "digest": "2bda37d22fc9929a55ac60332345c5232abe8c0bdb55d4c27e2e04e1c2faf8dc",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Animegg is an English anime streaming platform",
+            "description": "Animegg is an English anime streaming platform",
+            "languages": [
+                "en"
+            ],
+            "tags": [
+                "anime",
+                "stream"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/animegg/icon.png"
+        },
+        {
             "pluginId": "acropode.french-stream",
             "name": "French Stream",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/french-stream/acropode.french-stream-2.1.0.zip",
-            "digest": "0ee3129f1ec4eccb91e8fa4dcfef68d2248adf33e01334c7ab03b2cfec492305",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/french-stream/acropode.french-stream-2.1.1.zip",
+            "digest": "d780a899fc8608dbea62814e0d824188546a78819a59adf36fa4e6fc2fcd0bbf",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "French Stream est une plateforme française de streaming pour séries et films",

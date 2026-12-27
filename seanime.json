@@ -12,6 +12,18 @@
         "website": "https://anime-sama.tv"
     },
     {
+        "id": "animegg",
+        "name": "Animegg",
+        "description": "Animegg is an English anime streaming platform",
+        "manifestURI": "https://github.com/Acropode/extensions/releases/download/animegg/animegg.json",
+        "author": "Acropode",
+        "type": "onlinestream-provider",
+        "language": "javascript",
+        "lang": "en",
+        "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/animegg/icon.png",
+        "website": "https://www.animegg.org"
+    },
+    {
         "id": "french-stream",
         "name": "French Stream",
         "description": "French Stream est une plateforme française de streaming pour séries et films",
