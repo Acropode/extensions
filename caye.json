@@ -70,6 +70,28 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/hentai-origines/icon.png"
         },
         {
+            "pluginId": "acropode.mangafreak",
+            "name": "MangaFreak",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/mangafreak/acropode.mangafreak-2.1.0.zip",
+            "digest": "3b876aa90c48a81437e4e32143693d46e788e37e316d4ebddabfa70743399561",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "MangaFreak is an English scanlation platform",
+            "description": "MangaFreak is an English scanlation platform",
+            "languages": [
+                "en"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/mangafreak/icon.png"
+        },
+        {
             "pluginId": "acropode.mangalib",
             "name": "MangaLib",
             "version": "2.1.0",
