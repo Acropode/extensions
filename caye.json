@@ -202,6 +202,28 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/nihonkuni/icon.png"
         },
         {
+            "pluginId": "acropode.novelfrance",
+            "name": "NovelFrance",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/novelfrance/acropode.novelfrance-2.1.0.zip",
+            "digest": "657deed2c81499868ba3d5af11862f9584a5cb6b2ca911273ee6f7a1cb0176ee",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "NovelFrance est une plateforme française de light novel",
+            "description": "NovelFrance est une plateforme française de light novel",
+            "languages": [
+                "fr"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/novelfrance/icon.png"
+        },
+        {
             "pluginId": "acropode.slashlib",
             "name": "SlashLib",
             "version": "2.1.0",
