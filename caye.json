@@ -202,6 +202,28 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/nihonkuni/icon.png"
         },
         {
+            "pluginId": "acropode.novelbin",
+            "name": "Novelbin",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/novelbin/acropode.novelbin-2.1.0.zip",
+            "digest": "445978a5c4a07405e6a98a1e8e860290d3a5a3cb146dd4bf9ce7885bdf82b96a",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Novelbin is an English light novel platform",
+            "description": "Novelbin is an English light novel platform",
+            "languages": [
+                "en"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/novelbin/icon.png"
+        },
+        {
             "pluginId": "acropode.novelfrance",
             "name": "NovelFrance",
             "version": "2.1.0",
