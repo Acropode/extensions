@@ -46,6 +46,51 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/animegg/icon.png"
         },
         {
+            "pluginId": "acropode.bllate",
+            "name": "Bllate",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/bllate/acropode.bllate-2.1.0.zip",
+            "digest": "40b8062e60c5fb12701e83b90ecba314190fde9e570e1729dd94c14adac6c580",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Bllate — это русскоязычная платформа ранобэ",
+            "description": "Bllate — это русскоязычная платформа ранобэ",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/bllate/icon.png"
+        },
+        {
+            "pluginId": "acropode.erolate",
+            "name": "Erolate",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/erolate/acropode.erolate-2.1.0.zip",
+            "digest": "483ca66d1f5aab237f62b4c17ab5354daf028eb0c993f236c9a6f6788a1e62e0",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Erolate — это русскоязычная платформа ранобэ",
+            "description": "Erolate — это русскоязычная платформа ранобэ",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "light-novel",
+                "reader",
+                "adult"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/erolate/icon.png"
+        },
+        {
             "pluginId": "acropode.french-stream",
             "name": "French Stream",
             "version": "2.1.1",
@@ -244,6 +289,28 @@
                 "source"
             ],
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/novelfrance/icon.png"
+        },
+        {
+            "pluginId": "acropode.rulate",
+            "name": "Rulate",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/rulate/acropode.rulate-2.1.0.zip",
+            "digest": "35a997f94c4a1881d27b1525c618af2e097a722f56e36a51d9b42d8b1205291b",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Rulate — это русскоязычная платформа ранобэ",
+            "description": "Rulate — это русскоязычная платформа ранобэ",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/rulate/icon.png"
         },
         {
             "pluginId": "acropode.skynovels",
