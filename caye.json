@@ -246,6 +246,28 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/novelfrance/icon.png"
         },
         {
+            "pluginId": "acropode.skynovels",
+            "name": "SkyNovels",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/skynovels/acropode.skynovels-2.1.0.zip",
+            "digest": "639865403c57a1abc5325e567dfdf2b161c96ad7f08248eaf31f3d0cbc30b267",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "SkyNovels es una plataforma de novelas ligeras en español",
+            "description": "SkyNovels es una plataforma de novelas ligeras en español",
+            "languages": [
+                "es"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/skynovels/icon.png"
+        },
+        {
             "pluginId": "acropode.slashlib",
             "name": "SlashLib",
             "version": "2.1.0",
