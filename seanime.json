@@ -48,6 +48,18 @@
         "website": "https://hentai-origines.com"
     },
     {
+        "id": "komiku",
+        "name": "Komiku",
+        "description": "Komiku adalah situs komik terjemahan bahasa Indonesia",
+        "manifestURI": "https://github.com/Acropode/extensions/releases/download/komiku/komiku.json",
+        "author": "Acropode",
+        "type": "manga-provider",
+        "language": "javascript",
+        "lang": "id",
+        "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/komiku/icon.png",
+        "website": "https://komiku.to"
+    },
+    {
         "id": "mangafreak",
         "name": "MangaFreak",
         "description": "MangaFreak is an English scanlation platform",

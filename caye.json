@@ -137,6 +137,28 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/hentai-origines/icon.png"
         },
         {
+            "pluginId": "acropode.komiku",
+            "name": "Komiku",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/komiku/acropode.komiku-2.1.0.zip",
+            "digest": "d37ed4b2c9bbe48c7723192a5279f433f9bc4b6fc2644cc21a1d818b7bc5d72e",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "Komiku adalah situs komik terjemahan bahasa Indonesia",
+            "description": "Komiku adalah situs komik terjemahan bahasa Indonesia",
+            "languages": [
+                "id"
+            ],
+            "tags": [
+                "manga",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/komiku/icon.png"
+        },
+        {
             "pluginId": "acropode.mangafreak",
             "name": "MangaFreak",
             "version": "2.1.0",
