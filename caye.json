@@ -379,6 +379,28 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/slashlib/icon.png"
         },
         {
+            "pluginId": "acropode.sunovels",
+            "name": "Sunovels",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/sunovels/acropode.sunovels-2.1.0.zip",
+            "digest": "bbe33ed681127e59e9aee9a2d22b0a323e81cef41d58396a4adc8a71761de8bc",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "شمس الروايات منصة عربية للروايات المترجمة",
+            "description": "شمس الروايات منصة عربية للروايات المترجمة",
+            "languages": [
+                "ar"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/sunovels/icon.png"
+        },
+        {
             "pluginId": "acropode.westmanga",
             "name": "WestManga",
             "version": "2.1.0",
