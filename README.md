@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/github/license/Acropode/extensions?labelColor=182a44&color=DEDEDE)](/LICENSE)
 
 A collection of extensions for [Caye](https://usecaye.com/docs/plugins) and [Seanime](https://seanime.app).  
-To request a new extension or report a bug, please [open an issue](https://github.com/Acropode/extensions-source/issues/new).
+To request a new extension or report a bug, please [open an issue](https://github.com/Acropode/extensions-source/issues/new/choose).
 
 ## Usage
 
