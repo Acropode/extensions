@@ -48,9 +48,9 @@
         {
             "pluginId": "acropode.bllate",
             "name": "Bllate",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/bllate/acropode.bllate-2.1.0.zip",
-            "digest": "40b8062e60c5fb12701e83b90ecba314190fde9e570e1729dd94c14adac6c580",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/bllate/acropode.bllate-2.1.1.zip",
+            "digest": "c02d0e7ab012c32f2cc1595b7be5aa7d4ec28939fb2d6cd7692466203a2a9d4c",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "Bllate — это русскоязычная платформа ранобэ",
@@ -70,9 +70,9 @@
         {
             "pluginId": "acropode.erolate",
             "name": "Erolate",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/erolate/acropode.erolate-2.1.0.zip",
-            "digest": "483ca66d1f5aab237f62b4c17ab5354daf028eb0c993f236c9a6f6788a1e62e0",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/erolate/acropode.erolate-2.1.1.zip",
+            "digest": "38dbf11d5be21f2e9170915438d6df42e1289e516e84f68ca9dc6072b7a51cf4",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "Erolate — это русскоязычная платформа ранобэ",
@@ -183,9 +183,9 @@
         {
             "pluginId": "acropode.mangalib",
             "name": "MangaLib",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/mangalib/acropode.mangalib-2.1.0.zip",
-            "digest": "c63318dc0d267b1fa9abdd36ee3c8627d754b7f98b819ba07de1644b21a21423",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/mangalib/acropode.mangalib-2.1.1.zip",
+            "digest": "66b29d57c785873d22546b4b67ddfb61db0bc36d9c669544d0a95ab5a383d7ca",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "MangaLib — это русскоязычная платформа сканлейта",
@@ -227,9 +227,9 @@
         {
             "pluginId": "acropode.mangataro",
             "name": "MangaTaro",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/mangataro/acropode.mangataro-2.1.0.zip",
-            "digest": "73bdba573af4a5856593494008434133ab630654b0ae0e6ef56e9f1fd58aac2e",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/mangataro/acropode.mangataro-2.1.1.zip",
+            "digest": "b395b4eb5f49dff398c13209713306e3b4978c8d85d2ad3c6d957eb07c63d69c",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "MangaTaro is an English scanlation platform",
@@ -249,9 +249,9 @@
         {
             "pluginId": "acropode.nihonkuni",
             "name": "NihonKuni",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/nihonkuni/acropode.nihonkuni-2.1.0.zip",
-            "digest": "5ef174f66fd742c3e2f4f35faaac55b2c664ecc30fd9d87083f749cda1f5f15b",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/nihonkuni/acropode.nihonkuni-2.1.1.zip",
+            "digest": "67bbc220fbe3c95184b2bfed1bb6ada532617708e6863b4300b4ccc861873dc0",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "NihonKuniは未加工の生スキャン（raw）を提供するプラットフォームです。",
@@ -313,11 +313,33 @@
             "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/novelfrance/icon.png"
         },
         {
+            "pluginId": "acropode.ranobelib",
+            "name": "RanobeLib",
+            "version": "2.1.0",
+            "url": "https://github.com/Acropode/extensions/releases/download/ranobelib/acropode.ranobelib-2.1.0.zip",
+            "digest": "3927d4d74902a7ac7f5b537806fd499f88edfc4b062e844185138c55d1dc2cbf",
+            "publisher": "Acropode",
+            "sdk": "^1.0.0",
+            "notes": "RanobeLib — это русскоязычная платформа ранобэ",
+            "description": "RanobeLib — это русскоязычная платформа ранобэ",
+            "languages": [
+                "ru"
+            ],
+            "tags": [
+                "light-novel",
+                "reader"
+            ],
+            "capabilities": [
+                "source"
+            ],
+            "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/lightnovel/ranobelib/icon.png"
+        },
+        {
             "pluginId": "acropode.rulate",
             "name": "Rulate",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/rulate/acropode.rulate-2.1.0.zip",
-            "digest": "35a997f94c4a1881d27b1525c618af2e097a722f56e36a51d9b42d8b1205291b",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/rulate/acropode.rulate-2.1.1.zip",
+            "digest": "bc42f2ee899ee65154f0ada08899173314d8c739566f047cd76c331a745fdaf5",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "Rulate — это русскоязычная платформа ранобэ",
@@ -359,9 +381,9 @@
         {
             "pluginId": "acropode.slashlib",
             "name": "SlashLib",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/slashlib/acropode.slashlib-2.1.0.zip",
-            "digest": "f4f12783dd8f19d0c1708d8ecf61dfa94efa362f69abf210a8d7058414a5e419",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/slashlib/acropode.slashlib-2.1.1.zip",
+            "digest": "84448a11aec9880438e62b77f6abbac8f4a949e91c38ec769e449526d809866f",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "SlashLib — это русскоязычная платформа сканлейта",
@@ -425,9 +447,9 @@
         {
             "pluginId": "acropode.zazaza",
             "name": "ZazaZa",
-            "version": "2.1.0",
-            "url": "https://github.com/Acropode/extensions/releases/download/zazaza/acropode.zazaza-2.1.0.zip",
-            "digest": "998b52e529ca90eafd33623da3aae9a6c507876710b5e466f62b47a701f69ac1",
+            "version": "2.1.1",
+            "url": "https://github.com/Acropode/extensions/releases/download/zazaza/acropode.zazaza-2.1.1.zip",
+            "digest": "c5ee3a2b6e8701a02967567f34f93da56be93429aec2be54dc5433b49f713e8e",
             "publisher": "Acropode",
             "sdk": "^1.0.0",
             "notes": "ZazaZa — это русскоязычная платформа сканлейта",
